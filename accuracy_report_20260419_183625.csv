@@ -1,0 +1,12 @@
+filename,true_label,predicted,score,correct
+0.mp4,violent,violent,0.6826,YES
+1.mp4,violent,violent,0.7539,YES
+2.mp4,violent,violent,0.7699,YES
+3.mp4,violent,non_violent,0.2323,NO
+4.mp4,violent,violent,0.609,YES
+0.mp4,non_violent,non_violent,0.4132,YES
+1.mp4,non_violent,non_violent,0.001,YES
+2.mp4,non_violent,non_violent,0.1131,YES
+3.mp4,non_violent,non_violent,0.1879,YES
+4.mp4,non_violent,violent,0.6186,NO
+5.mp4,non_violent,non_violent,0.2237,YES
